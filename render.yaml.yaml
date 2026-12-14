@@ -1,0 +1,12 @@
+# Render Blueprint - lets you deploy with one click ("New +" > "Blueprint").
+services:
+  - type: web
+    name: house-of-the-locust
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20

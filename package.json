@@ -1,0 +1,16 @@
+{
+  "name": "house-of-the-locust",
+  "version": "1.0.0",
+  "description": "House of the Locust - first-person co-op escape horror with online lobbies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "MIT"
+}
